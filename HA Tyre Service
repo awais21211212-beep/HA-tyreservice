@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HA Mobile Tyre Service</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header-3d">
+    <div class="container">
+      <h1>HA MOBILE TYRE SERVICE</h1>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Our Services</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero-3d">
+    <div class="hero-content">
+      <h2>MOBILE TYRE SERVICES ACROSS UK</h2>
+      <p>We offer fast mobile tyre replacement at your doorstep in the UK. Quick response, expert fitters, 24/7 service.</p>
+      <a href="https://wa.me/[YourNumberHere]" class="btn-whatsapp">💬 Chat on WhatsApp</a>
+    </div>
+  </section>
+
+  <section id="services" class="services-3d">
+    <h2>OUR SERVICES</h2>
+    <div class="service-boxes">
+      <div class="service">
+        <img src="https://img.icons8.com/ios-filled/100/004b76/tire.png" alt="Tyre Replacement">
+        <h3>Tyre Replacement</h3>
+        <p>We replace worn or damaged tyres with new ones at your location.</p>
+      </div>
+      <div class="service">
+        <img src="https://img.icons8.com/ios-filled/100/004b76/wrench.png" alt="Emergency Tyre Repair">
+        <h3>Emergency Tyre Repair</h3>
+        <p>24/7 emergency repair service for punctured or damaged tyres.</p>
+      </div>
+      <div class="service">
+        <img src="https://img.icons8.com/ios-filled/100/004b76/car-battery.png" alt="Battery Jump Start">
+        <h3>Battery Jump Start</h3>
+        <p>We provide immediate assistance with jump starting your vehicle's battery.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about-3d">
+    <h2>ABOUT US</h2>
+    <p>HA Mobile Tyre Service UK is dedicated to providing convenient and reliable tyre services wherever you are. 
+       Our skilled team ensures safe and efficient solutions for all your tyre needs.</p>
+  </section>
+
+  <section id="contact" class="contact-3d">
+    <h2>CONTACT US</h2>
+    <ul>
+      <li>📞 UK Number: <strong>[Your UK Number Here]</strong></li>
+      <li>📧 Email: <strong>[Your Business Gmail Here]</strong></li>
+      <li>📍 Service Coverage: Across UK</li>
+    </ul>
+  </section>
+
+  <footer class="footer-3d">
+    <p>© 2025 HA Mobile Tyre Service | All Rights Reserved</p>
+    <a href="https://wa.me/[YourNumberHere]" class="btn-whatsapp-footer">💬 Chat on WhatsApp</a>
+  </footer>
+</body>
+</html>
